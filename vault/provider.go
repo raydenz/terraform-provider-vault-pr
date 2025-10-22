@@ -223,6 +223,10 @@ var (
 			Resource:      UpdateSchemaResource(transitCMACDataSource()),
 			PathInventory: []string{"/transit/cmac/{name}/{url_mac_length}"},
 		},
+		"vault_jwt_auth_backend_role_list": {
+			Resource:      UpdateSchemaResource(jwtAuthBackendRoleListDataSource()),
+			PathInventory: []string{"/auth/oidc/role"},
+		},
 	}
 
 	ResourceRegistry = map[string]*provider.Description{
